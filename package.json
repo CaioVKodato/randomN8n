@@ -1,0 +1,42 @@
+{
+  "name": "n8n-nodes-random",
+  "version": "1.0.0",
+  "description": "n8n node for generating true random numbers using Random.org API",
+  "keywords": [
+    "n8n-community-node-package"
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/caiov/n8n-nodes-random",
+  "author": {
+    "name": "Caio V",
+    "email": "caiov@example.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/caiov/n8n-nodes-random.git"
+  },
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "files": [
+    "dist"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "credentials": [
+    ],
+    "nodes": [
+      "dist/nodes/Random/Random.node.js"
+    ]
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "n8n-workflow": "*",
+    "typescript": "^5.0.0"
+  },
+  "peerDependencies": {
+    "n8n-workflow": "*"
+  }
+}
